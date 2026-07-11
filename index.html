@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Resume</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for clean icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Portfolio</a>
+            <ul class="nav-menu">
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="resume-container">
+        
+        <!-- Profile / Hero Section -->
+        <section id="profile" class="section profile-section">
+            <div class="profile-grid">
+                <div class="profile-img-container">
+                    <!-- Replace with an actual image link or local path later -->
+                    <img src="https://via.placeholder.com/150" alt="Profile Photograph" class="profile-img">
+                </div>
+                <div class="profile-text">
+                    <h1>Vikshal Dedhia</h1>
+                    <p class="subtitle">Computer Engineering Student</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Objective -->
+        <section class="section">
+            <h2><i class="fas fa-bullseye"></i> Career Objective</h2>
+            <hr>
+            <p>Aspiring and detail-oriented Computer Engineering student seeking to leverage foundational technical expertise in programming, circuit simulation, and front-end development. Aiming to contribute to sustainable, impactful engineering projects while expanding capabilities in software engineering and modern web technologies.</p>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section">
+            <h2><i class="fas fa-graduation-cap"></i> Educational Qualifications</h2>
+            <hr>
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <h3>Bachelor of Engineering in Computer Engineering</h3>
+                    <span class="date">2025 - Present</span>
+                </div>
+                <p class="institution">Shah and Anchor Kutchhi Engineering College (SAKEC)</p>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section id="skills" class="section">
+            <h2><i class="fas fa-tools"></i> Technical Skills</h2>
+            <hr>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages & Software</h3>
+                    <ul>
+                        <li>C / C++</li>
+                        <li>Python</li>
+                        <li>HTML5 / CSS3 / JavaScript</li>
+                        <li>AutoCAD (2D & 3D Modeling)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Frameworks</h3>
+                    <ul>
+                        <li>MATLAB / Scilab</li>
+                        <li>Tinkercad (Circuit Simulation)</li>
+                        <li>Git / GitHub</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <h2><i class="fas fa-code"></i> Projects</h2>
+            <hr>
+            <div class="project-card">
+                <h3>Anti-Plastic Campaign Portal</h3>
+                <p class="project-meta">Web Development | Tech Stack: HTML5, CSS3, JavaScript</p>
+                <p>Designed and built a multi-page web platform dedicated to environmental awareness aligning with UN SDG 14 (Life Below Water). Implemented fully responsive UI layouts and intuitive global navigation grids.</p>
+            </div>
+            <div class="project-card">
+                <h3>Robotic Car Chassis Design</h3>
+                <p class="project-meta">Hardware & CAD Design | Tech Stack: AutoCAD</p>
+                <p>Engineered a detailed 2D orthographic and 3D geometric model for a functional robotic chassis. Successfully balanced custom wheelbase distribution constraints and strict ground clearance parameters.</p>
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements -->
+        <section class="section">
+            <h2><i class="fas fa-trophy"></i> Certifications & Achievements</h2>
+            <hr>
+            <ul class="custom-list">
+                <li><strong>Experiential Inquiry Course (EIC):</strong> Developed comprehensive structural framework analysis focusing on Good Health and Well-Being (UN SDG 3).</li>
+                <li><strong>Extracurricular:</strong> Active member of the college dance crew, performing and coordinating collaborative team schedules.</li>
+            </ul>
+        </section>
+
+        <!-- Contact Information -->
+        <section id="contact" class="section contact-section">
+            <h2><i class="fas fa-envelope"></i> Contact Information</h2>
+            <hr>
+            <div class="contact-grid">
+                <p><i class="fas fa-location-dot"></i> Mumbai, Maharashtra, India</p>
+                <p><i class="fas fa-envelope-open"></i> <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+                <p><i class="fas fa-phone"></i> +91 XXXXX XXXXX</p>
+            </div>
+            <div class="action-buttons">
+                <button id="download-btn" class="btn"><i class="fas fa-download"></i> Download Resume PDF</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
